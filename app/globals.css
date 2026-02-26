@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+}
+
+::selection {
+  background: rgba(0,0,0,0.08);
+}
+
+a { @apply underline decoration-black/20 underline-offset-4 hover:decoration-black/40; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
